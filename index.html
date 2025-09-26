@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">My Website</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Our Profile</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#message">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Welcome Section -->
+  <section class="welcome">
+    <h1 id="welcomeText">Hi, Welcome To Website</h1>
+    <p>Ini adalah website latihan pertama</p>
+  </section>
+
+  <!-- Headquarter -->
+  <section class="headquarter">
+    <h2>Our Headquarter</h2>
+    <div class="cities">
+      <div class="city">
+        <div class="circle"></div>
+        <p>Jakarta</p>
+      </div>
+      <div class="city">
+        <div class="circle"></div>
+        <p>Bandung</p>
+      </div>
+      <div class="city">
+        <div class="circle"></div>
+        <p>Surabaya</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section class="message" id="message">
+    <h2>Message Us</h2>
+    <div class="form-container">
+      <form id="messageForm">
+        <label>Nama:</label>
+        <input type="text" id="name" required><br>
+
+        <label>Tanggal Lahir:</label>
+        <input type="date" id="birthdate" required><br>
+
+        <label>Jenis Kelamin:</label>
+        <input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki
+        <input type="radio" name="gender" value="Perempuan"> Perempuan <br>
+
+        <label>Pesan:</label>
+        <textarea id="messageText" required></textarea><br>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <div class="result-box" id="resultBox">
+        <p><strong>Current time:</strong> <span id="currentTime"></span></p>
+        <p><strong>Nama:</strong> <span id="resName"></span></p>
+        <p><strong>Tanggal Lahir:</strong> <span id="resBirth"></span></p>
+        <p><strong>Jenis Kelamin:</strong> <span id="resGender"></span></p>
+        <p><strong>Pesan:</strong> <span id="resMessage"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Created by RevoU</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
